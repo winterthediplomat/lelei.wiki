@@ -65,6 +65,8 @@ The following code is a commented sample of a valid XML source file.
         <field type="int64">MessageSendTime</field>
         <field type="uint32">MessageChecksum</field>
       </fields>
+      <!-- you can specify a byte order. correct values are {big_endian, little_endian, as_host} -->
+      <byte_order>big_endian</byte_order>
     </structure>
   </structures>
 </protocol>
